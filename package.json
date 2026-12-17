@@ -1,0 +1,53 @@
+{
+  "name": "antidetect-proxy-manager",
+  "version": "1.2.0",
+  "description": "Zero-dependency sticky residential SOCKS5/HTTP proxy profile generator, exporter (Octo Browser, Dolphin Anty, AdsPower, GoLogin, Playwright), and session-collision auditor.",
+  "type": "module",
+  "main": "./src/index.mjs",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.mjs",
+      "default": "./src/index.mjs"
+    }
+  },
+  "bin": {
+    "antidetect-proxy-gen": "./bin/cli.mjs"
+  },
+  "files": [
+    "src/",
+    "bin/",
+    "generate-profiles.mjs",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "keywords": [
+    "antidetect",
+    "proxy",
+    "socks5",
+    "octo-browser",
+    "dolphin-anty",
+    "adspower",
+    "gologin",
+    "multilogin",
+    "sticky-proxy",
+    "residential-proxy"
+  ],
+  "author": "Volt Yazilim <support@hasproxy.com> (https://hasproxy.com)",
+  "license": "MIT",
+  "homepage": "https://hasproxy.com/en/integrations/dolphin-anty",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/voltYazilim/antidetect-proxy-manager.git"
+  },
+  "bugs": {
+    "url": "https://github.com/voltYazilim/antidetect-proxy-manager/issues"
+  }
+}
